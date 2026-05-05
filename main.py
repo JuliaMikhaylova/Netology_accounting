@@ -3,7 +3,7 @@ from application.db.people import get_employees
 from datetime import datetime
 
 if __name__ == '__main__':
-    print(f'Вызов функций {datetime.strftime(datetime.now(), '%d.%m.%Y')}:')
+    print(f"Вызов функций {datetime.strftime(datetime.now(), '%d.%m.%Y')}:")
     calculate_salary()
     get_employees()
 
